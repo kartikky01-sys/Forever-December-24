@@ -1,0 +1,600 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #09070d;
+    color: #fff;
+    font-family: Georgia, serif;
+    overflow-x: hidden;
+}
+
+.page {
+    min-height: 100vh;
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.page.active {
+    display: flex;
+    animation: fadeIn 1.5s ease;
+}
+
+h1 {
+    font-size: clamp(38px, 10vw, 65px);
+    font-weight: 400;
+    margin: 20px 0;
+}
+
+h1 span {
+    color: #e5c17c;
+    font-style: italic;
+}
+
+.small-title {
+    color: #d9b978;
+    letter-spacing: 4px;
+    font-size: 11px;
+}
+
+.subtitle {
+    color: #b9aab4;
+    margin-bottom: 35px;
+}
+
+button {
+    margin-top: 30px;
+    padding: 15px 28px;
+    border: 1px solid #d9b978;
+    background: rgba(217,185,120,0.1);
+    color: #f3dca9;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.4s;
+}
+
+button:hover {
+    background: #d9b978;
+    color: #09070d;
+    box-shadow: 0 0 30px #d9b97855;
+}
+
+.timer {
+    display: flex;
+    gap: 10px;
+    margin: 35px 0;
+}
+
+.timer div {
+    padding: 18px 10px;
+    min-width: 68px;
+    border: 1px solid #8d7045;
+    border-radius: 12px;
+    background: #ffffff08;
+}
+
+.timer strong {
+    display: block;
+    font-size: 32px;
+    color: #f3dca9;
+}
+
+.timer small {
+    color: #b9aab4;
+    font-size: 10px;
+}
+
+.bouquet {
+    font-size: 120px;
+    margin: 35px 0;
+    filter: drop-shadow(0 0 20px #e7a5b755);
+}
+
+.cake-container {
+    margin: 35px 0;
+}
+
+.candles {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.cake {
+    font-size: 130px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    width: 100%;
+    max-width: 400px;
+    margin: 30px 0;
+}
+
+.gallery img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border: 2px solid #b99a66;
+    border-radius: 10px;
+}
+
+.gift {
+    font-size: 120px;
+    margin: 30px;
+    cursor: pointer;
+}
+
+.letter {
+    display: none;
+    background: #fff1e5;
+    color: #71475a;
+    max-width: 420px;
+    padding: 25px;
+    border-radius: 12px;
+    line-height: 1.7;
+    text-align: left;
+}
+
+.letter h2 {
+    margin-bottom: 15px;
+}
+
+.letter p {
+    margin: 12px 0;
+}
+
+#birthdayMessages {
+    max-width: 340px;
+    line-height: 2;
+    color: #f3dca9;
+    margin-top: 20px;
+}
+
+#fireworks {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+section {
+  min-height: 100vh;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+section.active {
+  display: flex;
+}
+
+.timer {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.timer div {
+  background: rgba(255, 215, 0, 0.08);
+  border: 1px solid rgba(255, 215, 0, 0.5);
+  border-radius: 12px;
+  padding: 18px;
+  color: #ffd978;
+  font-size: 24px;
+}
+
+.timer small {
+  display: block;
+  font-size: 12px;
+  margin-top: 5px;
+  color: white;
+}
+
+.timer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.timer div {
+    min-width: 75px;
+    padding: 18px 12px;
+    border: 1px solid rgba(255, 215, 140, 0.5);
+    border-radius: 14px;
+    background: rgba(255, 215, 140, 0.07);
+    box-shadow: 0 0 18px rgba(255, 190, 80, 0.08);
+}
+
+.timer strong {
+    display: block;
+    color: #f7d58b;
+    font-size: 30px;
+}
+
+.timer small {
+    display: block;
+    color: #e6d6bd;
+    margin-top: 7px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.gift-box {
+    font-size: 90px;
+    text-align: center;
+    cursor: pointer;
+    margin: 25px auto;
+}
+
+#giftContent {
+    text-align: center;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+/* =================================
+   DREAMY CINEMATIC THEME
+================================= */
+
+body.dreamy-mode {
+    background:
+        radial-gradient(ellipse at 15% 15%, rgba(190, 140, 220, 0.22), transparent 40%),
+        radial-gradient(ellipse at 85% 80%, rgba(255, 160, 195, 0.20), transparent 45%),
+        linear-gradient(135deg, #100d20, #21152e 55%, #160f25);
+    color: #fff4fa;
+    overflow-x: hidden;
+}
+
+/* Soft dreamy glow over the whole website */
+
+body.dreamy-mode::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    background:
+        radial-gradient(circle at 50% 50%,
+        rgba(255, 190, 220, 0.07), transparent 65%);
+}
+
+/* Keep page content above the glow */
+
+body.dreamy-mode .page {
+    position: relative;
+    z-index: 1;
+    color: #fff4fa;
+    background: transparent;
+}
+
+/* Dreamy headings */
+
+body.dreamy-mode h1,
+body.dreamy-mode h2,
+body.dreamy-mode h3 {
+    color: #ffe0f0;
+    text-shadow:
+        0 0 10px rgba(255, 170, 215, 0.65),
+        0 0 28px rgba(190, 140, 255, 0.35);
+    letter-spacing: 1px;
+}
+
+/* Elegant paragraph text */
+
+body.dreamy-mode p {
+    color: #f5ddeb;
+    line-height: 1.8;
+}
+
+/* Dreamy buttons */
+
+body.dreamy-mode button {
+    color: #542b50;
+    background: linear-gradient(135deg, #ffe0ef, #d9c5ff);
+    border: 1px solid rgba(255,255,255,0.65);
+    border-radius: 30px;
+    padding: 12px 25px;
+    font-weight: 600;
+    box-shadow: 0 5px 22px rgba(226, 165, 225, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+body.dreamy-mode button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 28px rgba(238, 176, 235, 0.42);
+}
+
+/* Gallery photos */
+
+body.dreamy-mode .gallery img {
+    border: 2px solid rgba(255, 220, 245, 0.7);
+    border-radius: 18px;
+    box-shadow: 0 8px 28px rgba(220, 150, 230, 0.22);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+body.dreamy-mode .gallery img:hover {
+    transform: scale(1.035);
+    box-shadow: 0 12px 35px rgba(255, 170, 220, 0.38);
+}
+
+/* Birthday letter */
+
+body.dreamy-mode #giftContent {
+    background: rgba(255, 225, 242, 0.08);
+    border: 1px solid rgba(255, 210, 240, 0.25);
+    border-radius: 22px;
+    box-shadow: 0 0 30px rgba(220, 150, 235, 0.15);
+    backdrop-filter: blur(10px);
+    color: #fff0f8;
+}
+
+/* Countdown */
+
+body.dreamy-mode .timer {
+    color: #ffe0f2;
+    text-shadow: 0 0 15px rgba(255, 160, 220, 0.65);
+}
+
+/* ==================================
+   DREAMY 3D BIRTHDAY CAKE
+================================== */
+
+.dreamy-cake-scene {
+    position: relative;
+    width: min(100%, 440px);
+    min-height: 390px;
+    margin: 35px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 25px 10px 15px;
+    box-sizing: border-box;
+    overflow: visible;
+}
+
+.dreamy-cake {
+    position: relative;
+    width: 270px;
+    height: 205px;
+    margin: 0 auto 15px;
+    animation: dreamyCakeFloat 4s ease-in-out infinite;
+    filter: drop-shadow(0 15px 18px rgba(220, 120, 190, 0.25));
+}
+
+.cake-top {
+    position: absolute;
+    top: 0;
+    left: 25px;
+    width: 220px;
+    height: 48px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #fff2fb, #f6c9e5);
+    border: 3px solid #ffe8f5;
+    z-index: 3;
+    box-shadow: inset 0 -6px 10px rgba(210, 130, 175, 0.2);
+}
+
+.cake-layer {
+    position: absolute;
+    left: 25px;
+    width: 220px;
+    background: linear-gradient(90deg, #d98db9, #ffe0f0 48%, #d98db9);
+    border: 2px solid #ffe9f5;
+    box-sizing: border-box;
+}
+
+.cake-layer-top {
+    top: 28px;
+    height: 53px;
+    border-radius: 8px 8px 16px 16px;
+    background: linear-gradient(90deg, #e9a7cd, #fff0f8 50%, #e9a7cd);
+    z-index: 2;
+}
+
+.cake-layer-middle {
+    top: 76px;
+    height: 57px;
+    border-radius: 8px 8px 17px 17px;
+    background: linear-gradient(90deg, #bd78b1, #f7d2ed 50%, #bd78b1);
+    z-index: 1;
+}
+
+.cake-layer-bottom {
+    top: 127px;
+    height: 58px;
+    border-radius: 8px 8px 18px 18px;
+    background: linear-gradient(90deg, #e6a0c8, #fff0f7 50%, #e6a0c8);
+}
+
+.icing-drip {
+    position: absolute;
+    top: 0;
+    width: 17px;
+    height: 23px;
+    background: #fff0f8;
+    border-radius: 0 0 12px 12px;
+}
+
+.drip-one { left: 35px; height: 27px; }
+.drip-two { left: 100px; height: 18px; }
+.drip-three { left: 165px; height: 30px; }
+
+.cream-line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 13px;
+    height: 7px;
+    background: rgba(255, 247, 253, 0.9);
+    border-radius: 50%;
+}
+
+.cake-plate {
+    position: absolute;
+    bottom: 0;
+    left: 5px;
+    width: 260px;
+    height: 20px;
+    border-radius: 50%;
+    background: linear-gradient(180deg, #fff3fa, #c9a8d6);
+    box-shadow: 0 8px 16px rgba(100, 50, 100, 0.2);
+}
+
+.cake-berry {
+    position: absolute;
+    font-size: 22px;
+    top: 7px;
+}
+
+.berry-one { left: 35px; }
+.berry-two { left: 95px; top: -2px; }
+.berry-three { right: 30px; }
+
+.cake-pearl {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background: #fff;
+    border-radius: 50%;
+    box-shadow: 0 0 8px #fff;
+}
+
+.pearl-one { left: 70px; top: 27px; }
+.pearl-two { left: 145px; top: 29px; }
+.pearl-three { right: 12px; top: 20px; }
+
+.cake-decoration {
+    position: absolute;
+    top: 23px;
+    color: #c16d9f;
+    font-size: 17px;
+}
+
+.cake-decoration:nth-child(2) { left: 45px; }
+.cake-decoration:nth-child(3) { left: 105px; }
+.cake-decoration:nth-child(4) { right: 40px; }
+
+/* Candles */
+
+.dreamy-candles {
+    position: absolute;
+    z-index: 5;
+    top: 125px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 155px;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+}
+
+.dreamy-candles .candle {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 0;
+}
+
+.candle-stick {
+    display: block;
+    width: 12px;
+    height: 44px;
+    border-radius: 4px;
+    background: repeating-linear-gradient(
+        0deg,
+        #fff5fb 0 8px,
+        #f3b4d4 8px 12px
+    );
+    box-shadow: 0 0 8px rgba(255, 210, 240, 0.6);
+}
+
+.candle-flame {
+    display: block;
+    font-size: 19px;
+    line-height: 1;
+    margin-bottom: 2px;
+    animation: candleDreamyGlow 1s ease-in-out infinite alternate;
+    filter: drop-shadow(0 0 8px #ffb2db);
+}
+
+.candle-one { transform: translateY(9px); }
+.candle-three { transform: translateY(9px); }
+
+@keyframes candleDreamyGlow {
+    from { transform: scale(0.92) rotate(-3deg); }
+    to { transform: scale(1.08) rotate(3deg); }
+}
+
+@keyframes dreamyCakeFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+/* Sparkles around cake */
+
+.cake-sparkle {
+    position: absolute;
+    color: #ffe0f4;
+    font-size: 25px;
+    text-shadow: 0 0 12px #f4b5e4;
+    animation: cakeSparkle 2.5s ease-in-out infinite alternate;
+}
+
+.sparkle-one { top: 75px; left: 12%; }
+.sparkle-two { top: 160px; right: 10%; animation-delay: .8s; }
+.sparkle-three { top: 20px; right: 17%; animation-delay: 1.2s; }
+
+@keyframes cakeSparkle {
+    from { opacity: .3; transform: scale(.8) rotate(0deg); }
+    to { opacity: 1; transform: scale(1.2) rotate(35deg); }
+}
+
+.cake-subtitle {
+    color: #f5ddeb;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#cake #birthdayMessages {
+    margin: 20px auto;
+    text-align: center;
+    color: #ffe2f3;
+    line-height: 1.8;
+}

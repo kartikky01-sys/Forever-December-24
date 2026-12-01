@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Nikky ❤️</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <div class="particles"></div>
+
+    <!-- SECTION 1: WELCOME -->
+    <section id="welcome" class="page active">
+        <p class="small-title">A LITTLE SURPRISE FOR YOU</p>
+
+        <h1>For <span>Nikky</span></h1>
+
+        <p class="subtitle">
+            Something magical is waiting...
+        </p>
+
+        <button onclick="startJourney()">
+            Enter the celebration ✨
+        </button>
+    </section>
+
+    <!-- SECTION 2: COUNTDOWN -->
+    <section id="countdown" class="page">
+        <p class="small-title">THE COUNTDOWN BEGINS</p>
+
+        <h1>Until Your <span>Special Day</span></h1>
+
+        <div class="timer">
+            <div><strong id="days">00</strong><small>Days</small></div>
+            <div><strong id="hours">00</strong><small>Hours</small></div>
+            <div><strong id="minutes">00</strong><small>Minutes</small></div>
+            <div><strong id="seconds">00</strong><small>Seconds</small></div>
+        </div>
+
+        <p>24 December 2026</p>
+
+        <button onclick="showBouquet()">Continue ✨</button>
+    </section>
+
+    <!-- SECTION 3: BOUQUET -->
+    <section id="bouquet" class="page">
+        <p class="small-title">A FLOWER FOR YOU</p>
+
+        <h1>A Bouquet of <span>Flower</span></h1>
+
+
+        <div class="bouquet-flowers bouquet">
+            <div class="flower-arrangement">
+
+
+               
+<div class="bouquet-flowers bouquet">
+    <div class="flower-arrangement">
+
+        <div class="growing-stems"></div>
+
+        <div class="growing-leaves">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="lily lily-one">
+            <div class="lily-bud"></div>
+            <div class="lily-open">
+                <span></span><span></span><span></span>
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+
+        <div class="lily lily-two">
+            <div class="lily-bud"></div>
+            <div class="lily-open">
+                <span></span><span></span><span></span>
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+
+        <div class="lily lily-three">
+            <div class="lily-bud"></div>
+            <div class="lily-open">
+                <span></span><span></span><span></span>
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+
+        <div class="bouquet-wrap"></div>
+        <div class="bouquet-ribbon"></div>
+
+    </div>
+</div>
+
+
+
+            </div>
+        </div>
+
+
+        <p>Every flower carries a little wish for you.</p>
+
+
+        <!-- MULTILINGUAL BIRTHDAY WISHES -->
+
+        <button onclick="showLanguageWishes()">
+            Click Here!
+        </button>
+
+        <div id="languageMessages" class="hidden"></div>
+
+        <button onclick="transformFlowers()">
+            Reveal Your Cake ✨
+        </button>
+    </section>
+
+
+    <!-- SECTION: DREAMY BIRTHDAY CAKE -->
+    <section id="cake" class="page">
+
+        <p class="small-title">A LITTLE MAGIC FOR YOU ✨</p>
+
+        <h1>A Cake Made With <span>Love</span></h1>
+
+        <p class="cake-subtitle">
+            Close your eyes and make a beautiful wish...
+        </p>
+
+        <div class="cake-container dreamy-cake-scene">
+
+            <div class="cake-sparkle sparkle-one">✦</div>
+            <div class="cake-sparkle sparkle-two">✧</div>
+            <div class="cake-sparkle sparkle-three">✦</div>
+
+            <!-- Candles -->
+            <div class="candles dreamy-candles">
+
+                <span class="candle candle-one">
+                    <span class="candle-flame">🔥</span>
+                    <span class="candle-stick"></span>
+                </span>
+
+                <span class="candle candle-two">
+                    <span class="candle-flame">🔥</span>
+                    <span class="candle-stick"></span>
+                </span>
+
+                <span class="candle candle-three">
+                    <span class="candle-flame">🔥</span>
+                    <span class="candle-stick"></span>
+                </span>
+
+            </div>
+
+            <!-- CSS designed cake -->
+            <div class="dreamy-cake">
+
+                <div class="cake-top">
+                    <span class="cake-berry berry-one">🍓</span>
+                    <span class="cake-berry berry-two">🍓</span>
+                    <span class="cake-berry berry-three">🍓</span>
+                    <span class="cake-pearl pearl-one"></span>
+                    <span class="cake-pearl pearl-two"></span>
+                    <span class="cake-pearl pearl-three"></span>
+                </div>
+
+                <div class="cake-layer cake-layer-top">
+                    <div class="icing-drip drip-one"></div>
+                    <div class="icing-drip drip-two"></div>
+                    <div class="icing-drip drip-three"></div>
+                </div>
+
+                <div class="cake-layer cake-layer-middle">
+                    <div class="cream-line"></div>
+                </div>
+
+                <div class="cake-layer cake-layer-bottom">
+                    <div class="cream-line"></div>
+                    <div class="cake-decoration">♡</div>
+                    <div class="cake-decoration">♡</div>
+                    <div class="cake-decoration">♡</div>
+                </div>
+
+                <div class="cake-plate"></div>
+
+            </div>
+
+        </div>
+
+        <button id="blowButton" onclick="blowCandles()">
+            Make a Wish & Blow Candles 🕯️
+        </button>
+
+        <div id="birthdayMessages"></div>
+
+        <button onclick="showGallery()">
+            Continue to Memories 📸
+        </button>
+
+        <canvas id="fireworks"></canvas>
+
+    </section>
+
+
+
+    <!-- SECTION: PHOTO GALLERY -->
+    <section id="gallery" class="page">
+
+        <p class="small-title">BEAUTIFUL MEMORIES</p>
+
+        <h1>Little <span>Gallery</span> 📸</h1>
+
+        <div class="gallery">
+            <img src="assets/images/photo1.jpeg" alt="Memory 1">
+            <img src="assets/images/photo2.jpeg" alt="Memory 2">
+            <img src="assets/images/photo3.jpg" alt="Memory 3">
+            <img src="assets/images/photo4.jpg" alt="Memory 4">
+        </div>
+
+        <p>Every picture holds a beautiful memory. 💗</p>
+
+        <button onclick="showGift()">
+            One Last Surprise 🎁
+        </button>
+
+    </section>
+
+
+
+
+    <section id="gift" class="page">
+
+        <h1>Message For You 💗</h1>
+
+        <div id="giftBox" class="gift-box">
+            🎁
+        </div>
+
+        <button id="giftButton" onclick="openGift()">
+            Open Your Gift
+        </button>
+
+        <div id="giftContent" class="hidden">
+
+            <div class="envelope">
+
+                <div class="envelope-back"></div>
+
+                <div class="letter-paper">
+                    <h2>Dear Nikky, Madam💗</h2>
+
+                    <p>Happy Birthday! 🎂</p>
+
+                    <p>
+                        May your life keep growing beautifully,
+                        and may you achieve new heights of success.
+                        Keep smiling, keep shining, and never stop dreaming.
+                    </p>
+
+                    <p>
+                        I hope all your 11:11 wishes and dreams come true. ✨
+                    </p>
+
+                    <p>
+                        Wishing you endless happiness and a beautiful future! 🌷
+                    </p>
+
+                    <p>Happy Birthday once again! 💕</p>
+                </div>
+
+                <div class="envelope-flap"></div>
+                <div class="envelope-front"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- AUDIO -->
+    <audio id="birthdaySong" loop preload="auto">
+    <source src="assets/music/birthday-song.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="fireworkSound" preload="auto">
+    <source src="assets/sounds/fireworks.mp3" type="audio/mpeg">
+</audio>
+
+    <script src="js/main.js"></script>
+    <script src="js/countdown.js"></script>
+    <script src="js/bouquet.js"></script>
+    <script src="js/cake.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/gift.js"></script>
+    <script src="js/messages.js"></script>
+</body>
+
+</html>
