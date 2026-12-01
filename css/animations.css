@@ -1,0 +1,1211 @@
+
+/* Smooth entrance animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes glow {
+  0%, 100% {
+    text-shadow: 0 0 8px #d6a84b;
+  }
+  50% {
+    text-shadow: 0 0 25px #ffd978, 0 0 40px #d6a84b;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(0.7);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.3);
+  }
+}
+
+@keyframes petalFall {
+  0% {
+    transform: translateY(-20px) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(350px) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes candleGlow {
+  0%, 100% {
+    filter: drop-shadow(0 0 5px #ffd700);
+  }
+  50% {
+    filter: drop-shadow(0 0 18px #ffae00);
+  }
+}
+
+@keyframes fireworkFlash {
+  0% {
+    opacity: 0;
+    transform: scale(0.2);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.5);
+  }
+}
+
+@keyframes giftOpen {
+  from {
+    transform: rotate(0deg) scale(1);
+  }
+  to {
+    transform: rotate(-12deg) scale(1.2);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 1.2s ease both;
+}
+
+.glow-text {
+  animation: glow 2.5s infinite ease-in-out;
+}
+
+.floating {
+  animation: float 3s infinite ease-in-out;
+}
+
+.sparkle {
+  animation: sparkle 2s infinite ease-in-out;
+}
+
+.candle-flame {
+  animation: candleGlow 1s infinite ease-in-out;
+}
+
+/* Bouquet floating animation */
+.bouquet-flowers {
+    font-size: 100px;
+    animation: float 3s ease-in-out infinite;
+    filter: drop-shadow(0 0 18px rgba(255, 190, 120, 0.4));
+}
+
+/* Falling flower petals */
+.falling-petal {
+    position: absolute;
+    top: 10%;
+    pointer-events: none;
+    z-index: 5;
+    animation: petalFall 4s linear forwards;
+}
+
+/* Bouquet transformation */
+.bouquet-transform {
+    animation: bouquetDisappear 1.8s ease forwards;
+}
+
+@keyframes bouquetDisappear {
+    0% {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+    }
+
+    50% {
+        opacity: 0.7;
+        transform: scale(1.3) rotate(12deg);
+    }
+
+    100% {
+        opacity: 0;
+        transform: scale(0.2) rotate(35deg);
+    }
+}
+
+#bouquet {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Candle flame */
+.candle-flame {
+    display: inline-block;
+    animation: flameFlicker 0.5s infinite alternate;
+    transform-origin: center bottom;
+}
+
+@keyframes flameFlicker {
+    from {
+        transform: scale(1) rotate(-4deg);
+        opacity: 0.8;
+    }
+
+    to {
+        transform: scale(1.15) rotate(4deg);
+        opacity: 1;
+    }
+}
+
+/* Candle blown out */
+.flame-out {
+    animation: flameDisappear 0.5s forwards !important;
+}
+
+@keyframes flameDisappear {
+    to {
+        opacity: 0;
+        transform: translateY(-20px) scale(0);
+    }
+}
+
+/* Celebration message */
+#birthdayMessages {
+    margin-top: 25px;
+    animation: fadeIn 1.5s ease;
+}
+
+/* Fireworks canvas */
+#fireworks {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 20;
+}
+
+/* Gallery photo animation */
+.gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 215, 140, 0.4);
+    box-shadow: 0 0 18px rgba(255, 190, 80, 0.12);
+}
+
+/* Photo hover effect */
+.gallery img:hover {
+    transform: scale(1.04);
+    transition: transform 0.3s ease;
+}
+
+/* Gift box */
+.gift-box {
+    font-size: 110px;
+    cursor: pointer;
+    margin: 25px 0;
+    filter: drop-shadow(0 0 20px rgba(255, 190, 80, 0.4));
+    transition: transform 0.5s ease;
+}
+
+.gift-open-animation {
+    animation: giftOpening 0.9s ease forwards;
+}
+
+@keyframes giftOpening {
+    0% {
+        transform: scale(1) rotate(0);
+    }
+
+    40% {
+        transform: scale(1.3) rotate(-12deg);
+    }
+
+    70% {
+        transform: scale(1.2) rotate(12deg);
+    }
+
+    100% {
+        transform: scale(0.8);
+        opacity: 0.25;
+    }
+}
+
+/* Gift content */
+.hidden {
+    display: none;
+}
+
+#giftContent {
+    width: 100%;
+    max-width: 600px;
+}
+
+.gift-flowers {
+    font-size: 55px;
+    margin: 20px 0;
+    animation: float 3s infinite ease-in-out;
+}
+
+/* Birthday letter */
+.letter {
+    max-width: 550px;
+    width: 90%;
+    margin: 20px auto;
+    padding: 30px;
+    border: 1px solid rgba(255, 215, 140, 0.5);
+    border-radius: 18px;
+    background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.09),
+        rgba(255, 215, 140, 0.04)
+    );
+    box-shadow: 0 0 30px rgba(255, 190, 80, 0.1);
+    text-align: left;
+    line-height: 1.9;
+}
+
+.letter h2,
+.letter h3 {
+    color: #f7d58b;
+    text-align: center;
+}
+
+.letter p {
+    color: #f1e4d0;
+}
+
+.final-message {
+    margin-top: 25px;
+    color: #ffd978;
+    font-size: 18px;
+}
+
+/* Multilingual birthday wishes */
+
+#languageMessages {
+    width: 100%;
+    max-width: 650px;
+    margin: 25px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+}
+
+#languageMessages.hidden {
+    display: none;
+}
+
+.wish-petal {
+    padding: 18px;
+    border: 1px solid rgba(255, 215, 140, 0.4);
+    border-radius: 45% 45% 18px 18px;
+    background: rgba(255, 215, 140, 0.07);
+    box-shadow: 0 0 18px rgba(255, 190, 80, 0.08);
+    opacity: 0;
+    animation: wishAppear 0.8s ease forwards;
+}
+
+.wish-petal h3 {
+    color: #ffd978;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.wish-petal p {
+    color: #f4e6d2;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+@keyframes wishAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@media (max-width: 480px) {
+    #languageMessages {
+        grid-template-columns: 1fr;
+    }
+}
+
+.gift-open-animation {
+    animation: giftOpen 0.9s ease forwards;
+}
+
+@keyframes giftOpen {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.3) rotate(10deg);
+    }
+    100% {
+        transform: scale(0);
+        opacity: 0;
+    }
+}
+
+/* =================================
+   DREAMY CINEMATIC ANIMATIONS
+================================= */
+
+/* Every new section enters like a movie scene */
+
+body.dreamy-mode .page.active {
+    animation: dreamySceneIn 1s ease both;
+}
+
+@keyframes dreamySceneIn {
+    from {
+        opacity: 0;
+        transform: translateY(18px) scale(0.985);
+        filter: blur(5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+    }
+}
+
+/* Soft floating title */
+
+body.dreamy-mode h1 {
+    animation: dreamyTitle 3s ease-in-out infinite alternate;
+}
+
+@keyframes dreamyTitle {
+    from {
+        text-shadow: 0 0 8px rgba(255, 180, 220, 0.4);
+    }
+    to {
+        text-shadow:
+            0 0 15px rgba(255, 180, 220, 0.85),
+            0 0 32px rgba(195, 155, 255, 0.5);
+    }
+}
+
+/* Bouquet floating */
+
+body.dreamy-mode .bouquet-flowers {
+    animation: bouquetFloat 4s ease-in-out infinite;
+}
+
+@keyframes bouquetFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-9px);
+    }
+}
+
+/* Falling flower petals */
+
+body.dreamy-mode .falling-petal {
+    animation: dreamyPetalFall 7s linear infinite;
+}
+
+@keyframes dreamyPetalFall {
+    0% {
+        transform: translateY(-30px) rotate(0deg);
+        opacity: 0;
+    }
+    15% {
+        opacity: 0.9;
+    }
+    100% {
+        transform: translateY(105vh) rotate(300deg);
+        opacity: 0;
+    }
+}
+
+/* Gift reveal */
+
+body.dreamy-mode #giftContent.fade-in {
+    animation: dreamyLetterReveal 1.2s ease both;
+}
+
+@keyframes dreamyLetterReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.97);
+        filter: blur(6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+    }
+}
+
+/* Soft candle glow */
+
+body.dreamy-mode .candle-flame {
+    filter: drop-shadow(0 0 8px #ffb4db);
+}
+
+/* Smooth photo reveal */
+
+body.dreamy-mode .gallery img {
+    animation: dreamyPhotoIn 0.9s ease both;
+}
+
+@keyframes dreamyPhotoIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    body.dreamy-mode *,
+    body.dreamy-mode *::before,
+    body.dreamy-mode *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* Dreamy floating starlight */
+
+body.dreamy-mode::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.35;
+    background-image:
+        radial-gradient(2px 2px at 20% 30%, #fff 50%, transparent 100%),
+        radial-gradient(2px 2px at 75% 20%, #ffd8ed 50%, transparent 100%),
+        radial-gradient(3px 3px at 55% 75%, #e4caff 50%, transparent 100%),
+        radial-gradient(2px 2px at 90% 65%, #fff 50%, transparent 100%),
+        radial-gradient(2px 2px at 35% 85%, #ffd8ed 50%, transparent 100%);
+    background-size: 280px 280px;
+    animation: dreamyStarlight 18s linear infinite;
+}
+
+@keyframes dreamyStarlight {
+    from {
+        background-position: 0 0;
+    }
+    to {
+        background-position: 140px 280px;
+    }
+}
+
+/* DREAMY LETTER ENVELOPE */
+
+#giftContent {
+    width: min(92%, 430px);
+    margin: 35px auto;
+    perspective: 1000px;
+}
+
+.envelope {
+    position: relative;
+    width: 100%;
+    min-height: 250px;
+    margin: 40px auto;
+    background: #d99abf;
+    border-radius: 12px;
+    box-shadow: 0 12px 35px rgba(230, 140, 200, 0.3);
+    perspective: 1000px;
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+    background: #c987b0;
+    border-radius: 12px;
+}
+
+.letter-paper {
+    position: relative;
+    z-index: 2;
+    width: 88%;
+    margin: 0 auto;
+    top: 15px;
+    padding: 24px 18px;
+    box-sizing: border-box;
+    background: #fff5fa;
+    color: #70435e;
+    border-radius: 8px;
+    opacity: 0;
+    transform: translateY(90px);
+    transition:
+        transform 1.3s ease,
+        opacity 0.8s ease;
+    box-shadow: 0 5px 20px rgba(70, 30, 65, 0.15);
+}
+
+.letter-paper h2 {
+    color: #b75f91;
+    text-align: center;
+}
+
+.letter-paper p {
+    color: #70435e;
+    line-height: 1.8;
+}
+
+.envelope-flap {
+    position: absolute;
+    z-index: 4;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 55%;
+    background: #edb5d2;
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+    transform-origin: top;
+    transition: transform 0.9s ease;
+}
+
+.envelope-front {
+    position: absolute;
+    z-index: 3;
+    inset: 0;
+    background: #d99abf;
+    clip-path: polygon(0 0, 50% 58%, 100% 0, 100% 100%, 0 100%);
+    border-radius: 12px;
+}
+
+.envelope.open .envelope-flap {
+    transform: rotateX(180deg);
+}
+
+.envelope.open .letter-paper {
+    opacity: 1;
+    transform: translateY(-115px);
+    transition-delay: 0.7s;
+}
+
+@media (max-width: 480px) {
+    .envelope {
+        min-height: 220px;
+    }
+
+    .letter-paper {
+        padding: 18px 14px;
+    }
+
+    .envelope.open .letter-paper {
+        transform: translateY(-100px);
+    }
+}
+
+/* ==================================
+   DREAMY LETTER OPENING SEQUENCE
+================================== */
+
+#giftContent {
+    display: block;
+    width: min(92%, 440px);
+    margin: 175px auto 55px;
+    overflow: visible;
+}
+
+#giftContent.hidden {
+    display: none !important;
+}
+
+.envelope {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    margin: 0 auto;
+    background: #d995bd;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(225, 135, 195, 0.28);
+    perspective: 1000px;
+    overflow: visible;
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(135deg, #d88db7, #b96e9f);
+    border-radius: 12px;
+}
+
+.letter-paper {
+    position: absolute;
+    z-index: 2;
+    left: 6%;
+    bottom: 12px;
+    width: 88%;
+    box-sizing: border-box;
+    padding: 24px 20px;
+    background: linear-gradient(145deg, #fffafd, #fff0f7);
+    border: 1px solid #f5d6e8;
+    border-radius: 9px;
+    box-shadow: 0 8px 22px rgba(85, 40, 75, 0.16);
+    color: #70435e;
+    opacity: 0;
+    transform: translateY(20px);
+    transition:
+        transform 1.5s cubic-bezier(.2,.75,.25,1),
+        opacity .7s ease;
+}
+
+.letter-paper h2 {
+    color: #b75f91;
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.letter-paper p {
+    color: #70435e;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 12px 0;
+}
+
+.envelope-flap {
+    position: absolute;
+    z-index: 4;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 58%;
+    background: linear-gradient(145deg, #f3c1dc, #d98eb8);
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+    transform-origin: top center;
+    transition: transform 1s ease;
+    backface-visibility: visible;
+}
+
+.envelope-front {
+    position: absolute;
+    z-index: 3;
+    inset: 0;
+    background: linear-gradient(135deg, #e9a9ca, #c77ba9);
+    clip-path: polygon(0 0, 50% 58%, 100% 0, 100% 100%, 0 100%);
+    border-radius: 12px;
+}
+
+.envelope.open .envelope-flap {
+    transform: rotateX(180deg);
+}
+
+.envelope.open .letter-paper {
+    z-index: 5;
+    opacity: 1;
+    transform: translateY(-165px);
+    transition-delay: .8s;
+}
+
+/* Small heart seal */
+
+.envelope::after {
+    content: "♥";
+    position: absolute;
+    z-index: 6;
+    left: 50%;
+    top: 48%;
+    transform: translate(-50%, -50%);
+    color: #fff0fa;
+    font-size: 27px;
+    text-shadow: 0 0 12px #fff;
+    transition: opacity .3s ease;
+}
+
+.envelope.open::after {
+    opacity: 0;
+}
+
+@media (max-width: 480px) {
+    #giftContent {
+        width: 94%;
+        margin-top: 155px;
+    }
+
+    .letter-paper {
+        padding: 18px 14px;
+    }
+
+    .letter-paper p {
+        font-size: 14px;
+    }
+
+    .envelope.open .letter-paper {
+        transform: translateY(-145px);
+    }
+}
+
+/* FIX: FULL LETTER PAPER REVEAL */
+
+#gift {
+    overflow: visible !important;
+}
+
+#giftContent {
+    display: block;
+    width: min(92%, 440px);
+    margin: 180px auto 60px;
+    overflow: visible !important;
+}
+
+.envelope {
+    position: relative;
+    height: 220px;
+    overflow: visible !important;
+}
+
+.letter-paper {
+    position: absolute;
+    top: auto !important;
+    bottom: 12px;
+    left: 6%;
+    width: 88%;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    padding: 25px 20px;
+    box-sizing: border-box;
+    overflow: visible !important;
+
+    opacity: 0;
+    transform: translateY(20px);
+    transition:
+        transform 1.5s ease,
+        opacity 0.8s ease;
+}
+
+.envelope.open .letter-paper {
+    z-index: 10;
+    opacity: 1;
+    transform: translateY(-100px);
+    transition-delay: 0.8s;
+}
+
+.letter-paper h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.letter-paper p {
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 14px 0;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+    #giftContent {
+        width: 94%;
+        margin-top: 155px;
+    }
+
+    .letter-paper {
+        padding: 20px 15px;
+    }
+
+    .letter-paper p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .envelope.open .letter-paper {
+        transform: translateY(-90px);
+    }
+}
+/* Letter text visibility fix */
+.letter-paper {
+    position: relative;
+    z-index: 20;
+    width: min(90%, 420px);
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+
+    padding: 28px 24px !important;
+    box-sizing: border-box;
+
+    background: #fffdf8 !important;
+    color: #493344 !important;
+
+    font-size: 16px !important;
+    line-height: 1.8 !important;
+    text-align: center;
+
+    border-radius: 8px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.letter-paper h2 {
+    color: #b83270 !important;
+    font-size: 25px !important;
+    margin-bottom: 18px;
+}
+
+.letter-paper p {
+    color: #493344 !important;
+    font-size: 16px !important;
+    line-height: 1.8 !important;
+    margin: 12px 0 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* Mobile readability */
+@media (max-width: 480px) {
+    .letter-paper {
+        width: 92%;
+        padding: 22px 16px !important;
+        font-size: 15px !important;
+    }
+
+    .letter-paper h2 {
+        font-size: 22px !important;
+    }
+
+    .letter-paper p {
+        font-size: 15px !important;
+        line-height: 1.7 !important;
+    }
+}
+
+/* ✨ TWINKLING STARS */
+.dreamy-stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.star {
+    position: absolute;
+    width: 3px;
+    height: 3px;
+    background: #fff;
+    border-radius: 50%;
+    box-shadow: 0 0 8px #fff, 0 0 15px #e9b9ff;
+    animation: twinkle 2s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+    from {
+        opacity: 0.2;
+        transform: scale(0.6);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.5);
+    }
+}
+
+/* 🌠 SHOOTING STARS */
+
+/* 🌠 Falling Shooting Stars */
+.shooting-star {
+    position: fixed;
+    top: -100px;
+    left: 20%;
+    width: 3px;
+    height: 100px;
+
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        #ffffff,
+        #f2baff
+    );
+
+    border-radius: 50%;
+    box-shadow: 0 0 12px #fff, 0 0 20px #e8aaff;
+
+    transform: rotate(-35deg);
+    pointer-events: none;
+    z-index: 10;
+    opacity: 0;
+
+    animation: fallingStar 4s linear infinite;
+}
+
+.shooting-star:nth-child(2) {
+    left: 55%;
+    animation-delay: 2s;
+}
+
+.shooting-star:nth-child(3) {
+    left: 85%;
+    animation-delay: 4s;
+}
+
+/* 🌸 REALISTIC FALLING PETALS */
+
+.petal {
+    position: fixed;
+    top: -30px;
+    width: 16px;
+    height: 23px;
+    border-radius: 80% 10% 80% 10%;
+
+    background: linear-gradient(
+        135deg,
+        #fff0f5,
+        #f5a6c8 55%,
+        #d96b9d
+    );
+
+    box-shadow: 0 2px 6px rgba(190, 80, 130, 0.18);
+
+    pointer-events: none;
+    z-index: 5;
+
+    animation: petalFall linear forwards;
+}
+
+@keyframes petalFall {
+    0% {
+        transform: translate3d(0, -20px, 0)
+                   rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.95;
+    }
+
+    50% {
+        transform: translate3d(45px, 50vh, 0)
+                   rotate(180deg);
+    }
+
+    100% {
+        transform: translate3d(-35px, 110vh, 0)
+                   rotate(420deg);
+        opacity: 0;
+    }
+}
+
+
+
+
+/* 🌱 FLOWER GROWING ANIMATION */
+
+.flower-arrangement {
+    position: relative;
+    width: 280px;
+    height: 340px;
+    margin: auto;
+}
+
+.growing-stems {
+    position: absolute;
+    bottom: 35px;
+    left: 135px;
+    width: 5px;
+    height: 0;
+    border-radius: 10px;
+    background: #477e4c;
+    transform-origin: bottom;
+    animation: stemGrow 2s ease-out forwards;
+    z-index: 1;
+}
+
+@keyframes stemGrow {
+    to {
+        height: 190px;
+    }
+}
+
+/* LEAVES GROW FROM STEMS */
+
+.growing-leaves span {
+    position: absolute;
+    width: 40px;
+    height: 75px;
+    background: linear-gradient(135deg, #a8ce91, #367348);
+    border-radius: 0 100% 0 100%;
+    opacity: 0;
+    z-index: 2;
+    animation: leafGrow 1.3s ease-out forwards;
+}
+
+.growing-leaves span:nth-child(1) {
+    left: 95px;
+    top: 160px;
+    transform: rotate(-45deg);
+    animation-delay: 1s;
+}
+
+.growing-leaves span:nth-child(2) {
+    left: 145px;
+    top: 145px;
+    transform: rotate(135deg);
+    animation-delay: 1.2s;
+}
+
+.growing-leaves span:nth-child(3) {
+    left: 75px;
+    top: 205px;
+    transform: rotate(-55deg) scale(.8);
+    animation-delay: 1.4s;
+}
+
+.growing-leaves span:nth-child(4) {
+    left: 155px;
+    top: 200px;
+    transform: rotate(130deg) scale(.8);
+    animation-delay: 1.6s;
+}
+
+.growing-leaves span:nth-child(5) {
+    left: 110px;
+    top: 230px;
+    transform: rotate(-30deg) scale(.65);
+    animation-delay: 1.8s;
+}
+
+.growing-leaves span:nth-child(6) {
+    left: 145px;
+    top: 225px;
+    transform: rotate(130deg) scale(.65);
+    animation-delay: 2s;
+}
+
+@keyframes leafGrow {
+    from {
+        opacity: 0;
+        scale: .1;
+    }
+    to {
+        opacity: 1;
+        scale: 1;
+    }
+}
+
+/* LILY FLOWERS */
+
+.lily {
+    position: absolute;
+    width: 105px;
+    height: 105px;
+    z-index: 4;
+}
+
+.lily-one {
+    top: 10px;
+    left: 90px;
+}
+
+.lily-two {
+    top: 65px;
+    left: 20px;
+    transform: scale(.8);
+}
+
+.lily-three {
+    top: 65px;
+    right: 10px;
+    transform: scale(.85);
+}
+
+.lily-bud {
+    position: absolute;
+    width: 25px;
+    height: 65px;
+    left: 40px;
+    top: 15px;
+    background: linear-gradient(#fff7fb, #e99cbd);
+    border-radius: 90% 90% 35% 35%;
+    transform-origin: bottom;
+    animation: budDisappear .8s ease forwards;
+    animation-delay: 2.5s;
+}
+
+@keyframes budDisappear {
+    to {
+        opacity: 0;
+        transform: scale(.2);
+    }
+}
+
+/* PETALS OPEN */
+
+.lily-open {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    animation: lilyOpen 1.5s ease-out forwards;
+    animation-delay: 2.5s;
+}
+
+.lily-open span {
+    position: absolute;
+    width: 34px;
+    height: 65px;
+    left: 35px;
+    top: 0;
+    border-radius: 90% 90% 45% 45%;
+    background: linear-gradient(
+        to bottom,
+        #fffafd,
+        #f9d9e8 65%,
+        #eaa1c1
+    );
+    border: 1px solid #f2c3d8;
+    transform-origin: 50% 100%;
+}
+
+.lily-open span:nth-child(1) { transform: rotate(0deg); }
+.lily-open span:nth-child(2) { transform: rotate(60deg); }
+.lily-open span:nth-child(3) { transform: rotate(120deg); }
+.lily-open span:nth-child(4) { transform: rotate(180deg); }
+.lily-open span:nth-child(5) { transform: rotate(240deg); }
+.lily-open span:nth-child(6) { transform: rotate(300deg); }
+
+.lily-open::after {
+    content: "";
+    position: absolute;
+    top: 43px;
+    left: 46px;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: #e7b64e;
+}
+
+@keyframes lilyOpen {
+    from {
+        opacity: 0;
+        transform: scale(.1);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
